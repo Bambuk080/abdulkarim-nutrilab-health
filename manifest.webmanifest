@@ -1,0 +1,17 @@
+﻿{
+  "name": "NutriLab Health",
+  "short_name": "NutriLab",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eff8f2",
+  "theme_color": "#0c6b3d",
+  "description": "Каталог витаминов и БАДов с заказом через WhatsApp.",
+  "icons": [
+    {
+      "src": "assets/logo.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

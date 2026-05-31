@@ -1,0 +1,212 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NutriLab Health — витамины и БАДы</title>
+  <meta name="description" content="NutriLab Health — каталог витаминов и БАДов с заказом через WhatsApp." />
+  <meta name="theme-color" content="#eff8f2" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <div class="app">
+    <header class="topbar glass">
+      <a href="#" class="brand">
+        <img src="assets/logo.svg" alt="NutriLab Health" />
+        <div>
+          <strong>NutriLab</strong>
+          <span>Health</span>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#catalog">Каталог</a>
+        <a href="#about">О нас</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <button class="cart-btn" id="openCartBtn" type="button">
+        <span>Корзина</span>
+        <b id="cartCount">0</b>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero glass">
+        <div class="hero-copy">
+          <div class="label"><i></i> Витамины и БАДы</div>
+          <h1>Стильный каталог здоровья с заказом в WhatsApp</h1>
+          <p>
+            Клиент выбирает товары, добавляет их в корзину или нажимает «Купить».
+            Сайт сам формирует сообщение заказа и открывает WhatsApp.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#catalog" class="btn primary">Смотреть каталог</a>
+            <button class="btn ghost" id="heroCartBtn" type="button">Открыть корзину</button>
+          </div>
+
+          <div class="chips">
+            <span>Без онлайн-оплаты</span>
+            <span>Заказ в WhatsApp</span>
+            <span>Как приложение</span>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <div class="showcase glass-soft">
+            <div class="showcase-head">
+              <img src="assets/logo.svg" alt="" />
+              <div>
+                <b>NutriLab Health</b>
+                <span>Premium catalog</span>
+              </div>
+            </div>
+
+            <div class="packs">
+              <div class="pack pack-a"><b>Mg + B6</b><span>Swiss Bork</span></div>
+              <div class="pack pack-b"><b>Calm</b><span>Swiss Bork</span></div>
+              <div class="pack pack-c"><b>Multi</b><span>Nutraxin</span></div>
+            </div>
+
+            <div class="order-preview">
+              <div>
+                <b>Заказ готов</b>
+                <span>Откроется в WhatsApp</span>
+              </div>
+              <em>3 790 ₽</em>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="steps">
+        <div class="step glass">
+          <span>01</span>
+          <b>Выбор товара</b>
+          <p>Каталог, фильтры, поиск и подробная карточка.</p>
+        </div>
+        <div class="step glass">
+          <span>02</span>
+          <b>Корзина</b>
+          <p>Количество, удаление товаров и итоговая сумма.</p>
+        </div>
+        <div class="step glass">
+          <span>03</span>
+          <b>WhatsApp</b>
+          <p>Готовый текст заказа сразу открывается в чате.</p>
+        </div>
+      </section>
+
+      <section class="catalog glass" id="catalog">
+        <div class="section-head">
+          <div>
+            <div class="label"><i></i> Каталог</div>
+            <h2>Выберите товар</h2>
+          </div>
+          <p id="resultCount">0 товаров</p>
+        </div>
+
+        <div class="controls glass-soft">
+          <div class="search">
+            <span>⌕</span>
+            <input id="searchInput" type="search" placeholder="Поиск по названию, бренду или категории..." />
+          </div>
+
+          <div class="filters">
+            <select id="categoryFilter">
+              <option value="all">Все категории</option>
+            </select>
+            <select id="brandFilter">
+              <option value="all">Все бренды</option>
+            </select>
+            <select id="priceFilter">
+              <option value="all">Любая цена</option>
+              <option value="0-1800">До 1800 ₽</option>
+              <option value="1800-1900">1800–1900 ₽</option>
+              <option value="1900-999999">От 1900 ₽</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="pills" id="categoryPills"></div>
+        <div class="products" id="productsGrid"></div>
+      </section>
+
+      <section class="info-grid">
+        <div class="info glass" id="about">
+          <div class="label"><i></i> О нас</div>
+          <h2>NutriLab Health</h2>
+          <p>
+            Каталог витаминов и БАДов. Клиент выбирает товары на сайте,
+            а оформление заказа происходит через WhatsApp Business.
+          </p>
+        </div>
+
+        <div class="info glass" id="contacts">
+          <div class="label"><i></i> Контакты</div>
+          <h2>Связь</h2>
+          <p>
+            Доставка и оплата обсуждаются индивидуально в WhatsApp.
+            Заказ можно оформить через корзину или кнопку «Купить».
+          </p>
+          <button class="btn primary" id="contactBtn" type="button">Написать в WhatsApp</button>
+        </div>
+      </section>
+
+      <footer class="footer glass">
+        <p>
+          БАД. Не является лекарственным средством. Перед применением рекомендуется
+          проконсультироваться со специалистом.
+        </p>
+        <span>© NutriLab Health</span>
+      </footer>
+    </main>
+  </div>
+
+  <aside class="drawer" id="cartDrawer">
+    <div class="drawer-bg"></div>
+    <div class="drawer-panel glass">
+      <div class="drawer-head">
+        <div>
+          <div class="label"><i></i> Ваш заказ</div>
+          <h2>Корзина</h2>
+        </div>
+        <button class="round" id="closeCartBtn" type="button">×</button>
+      </div>
+
+      <div class="cart-items" id="cartItems"></div>
+
+      <div class="drawer-footer">
+        <div class="total">
+          <span>Итого</span>
+          <b id="cartTotal">0 ₽</b>
+        </div>
+        <button class="btn primary full" id="checkoutBtn" type="button">Оформить в WhatsApp</button>
+        <p>Доставка и оплата обсуждаются в WhatsApp.</p>
+      </div>
+    </div>
+  </aside>
+
+  <div class="modal" id="productModal">
+    <div class="modal-bg"></div>
+    <div class="modal-card glass">
+      <button class="round modal-close" id="closeModalBtn" type="button">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Добавлено в корзину</div>
+
+  <script src="products-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
